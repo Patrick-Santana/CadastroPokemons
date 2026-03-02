@@ -10,5 +10,5 @@ public class CadastroPokemonsApplication {
 		SpringApplication.run(CadastroPokemonsApplication.class, args);
 	}
 
-	public static ();
+
 }
